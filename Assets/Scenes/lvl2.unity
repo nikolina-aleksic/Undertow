@@ -204,7 +204,7 @@ MonoBehaviour:
   spotAngle: 70
   innerSpotAngle: 30
   intensity: 60
-  color: {r: 0.2936204, g: 0.4898593, b: 0.9547169, a: 1}
+  color: {r: 0.7546101, g: 0.79395014, b: 0.8867924, a: 1}
   downTilt: 5
   shadows: 2
   useFillLight: 1
@@ -164919,6 +164919,67 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4797576605556688983, guid: bfb67f7e3db1c7c499d185784c806ca6, type: 3}
   m_PrefabInstance: {fileID: 3703894456282435226}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5673794386796272344
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4065904157254331782, guid: 0f94b07584188da47b8b972f2472d7c5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4065904157254331782, guid: 0f94b07584188da47b8b972f2472d7c5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.65
+      objectReference: {fileID: 0}
+    - target: {fileID: 4065904157254331782, guid: 0f94b07584188da47b8b972f2472d7c5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.74
+      objectReference: {fileID: 0}
+    - target: {fileID: 4065904157254331782, guid: 0f94b07584188da47b8b972f2472d7c5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6361917
+      objectReference: {fileID: 0}
+    - target: {fileID: 4065904157254331782, guid: 0f94b07584188da47b8b972f2472d7c5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4065904157254331782, guid: 0f94b07584188da47b8b972f2472d7c5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.771531
+      objectReference: {fileID: 0}
+    - target: {fileID: 4065904157254331782, guid: 0f94b07584188da47b8b972f2472d7c5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4065904157254331782, guid: 0f94b07584188da47b8b972f2472d7c5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4065904157254331782, guid: 0f94b07584188da47b8b972f2472d7c5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4065904157254331782, guid: 0f94b07584188da47b8b972f2472d7c5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7910202195116086900, guid: 0f94b07584188da47b8b972f2472d7c5, type: 3}
+      propertyPath: targetCamera
+      value: 
+      objectReference: {fileID: 1436150112}
+    - target: {fileID: 8134192842439035392, guid: 0f94b07584188da47b8b972f2472d7c5, type: 3}
+      propertyPath: m_Name
+      value: koral
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0f94b07584188da47b8b972f2472d7c5, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -164937,3 +164998,4 @@ SceneRoots:
   - {fileID: 960080534}
   - {fileID: 105592523}
   - {fileID: 548216012}
+  - {fileID: 5673794386796272344}
