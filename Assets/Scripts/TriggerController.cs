@@ -54,6 +54,7 @@ public class TriggerController : MonoBehaviour
         onPlayerEnter.Invoke();
 
 
+
     }
 
     private void OnTriggerExit(Collider other)
