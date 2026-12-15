@@ -64,6 +64,8 @@ public class TeleportController : MonoBehaviour
     {
         if (!isTeleportActive || currentDestination == null) return;
 
+        Debug.Log($"Teleport: {gameObject.name} -> {currentDestination.name}", this);
+
         GameObject taggedPlayer = GameObject.FindGameObjectWithTag(playerTag);
         if (taggedPlayer == null) return;
 
