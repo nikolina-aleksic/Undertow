@@ -177,6 +177,7 @@ GameObject:
   - component: {fileID: 8796919606084816464}
   - component: {fileID: 3669046584546021703}
   - component: {fileID: 4435615010504186358}
+  - component: {fileID: 2261131328774964464}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -319,3 +320,19 @@ MonoBehaviour:
   g: -9
   mouseSensitivity: 2
   maxLookAngle: 90
+--- !u!114 &2261131328774964464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4429940051201995661}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae0dfbbc7f243f04ba893c887bc5a990, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  radius: 2
+  returnTime: 0.6
+  maxTrailLength: 4
+  teleportDistance: 3
